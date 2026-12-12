@@ -1,0 +1,23 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# Original and generated datasets
+data/raw/
+orders.csv
+output/*.csv
+
+# Environment variables and secrets
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
